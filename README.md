@@ -248,7 +248,7 @@ This project predicts patients of Hepatitis C based on a <a href="https://www.ka
 This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: collecting the data via web scraping from basketball-reference.com, data cleaning for training model purposes, and MVP predictions using three models of machine learning: <b>Ridge(), RandomForest(), and GradientBoosting()</b>
 </details>
 
-🔗[GitHub](https://github.com/itsalamhere/predicting-mvp-in-nba-seasons/tree/main) | nbviewer: 🔗[1-web_scraping](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/1-web_scraping.ipynb) 🔗[2-data_cleaning](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/2-data_cleaning.ipynb) 🔗[3-mvp_pred](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/3-mvp_predictions.ipynb) | 🏷️`web-scraping` `machine-learning` `real-world-data`
+🔗[GitHub](https://github.com/itsalamhere/predicting-mvp-in-nba-seasons/tree/main) nbviewer: 🔗[1-web_scraping](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/1-web_scraping.ipynb) 🔗[2-data_cleaning](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/2-data_cleaning.ipynb) 🔗[3-mvp_pred](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/3-mvp_predictions.ipynb) | 🏷️`web-scraping` `machine-learning` `real-world-data`
 
 <details>
 <summary><b>Detecting Pneumonia in X-Ray Images</b></summary>
@@ -299,26 +299,26 @@ This project classifies a patient of heart disease through several features by u
 <summary><b>Optimizing Model Prediction</b></summary>
 <br>
 <br>
-This project compares several models on `LinearRegression()` that include: <b>SequentialFeatureSelector</b> of Forward Selection and Backward Selection, <b>RidgeCV<b>, and <b>LassoCV</b>. The <a href="https://archive.ics.uci.edu/dataset/162/forest+fires">dataset</a> used consists of feature that results in `area` of damage in a forest. We're using `wind` (Wind speed) and `temp` (Temperature) as columns for reference model, all column the numerical values for regularized models of `RidgeCV` and `LassoCV`, and we'll cherrypick the best 2-6 features on forward and backward selection accordingly.
+This project compares several models on `LinearRegression()` that include: <b>SequentialFeatureSelector</b> of Forward Selection and Backward Selection, <b>RidgeCV</b>, and <b>LassoCV</b>. The dataset used consists of feature that results in `area` of damage in a forest. We're using `wind` (Wind speed) and `temp` (Temperature) as columns for reference model, all column the numerical values for regularized models of `RidgeCV` and `LassoCV`, and we'll cherrypick the best 2-6 features on forward and backward selection accordingly.
 </details>
 
-🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/optimizing_model_prediction.ipynb) | 🏷️ `machine-learning` `forward-selection` `backward-selection`
+🔗[Dataset](https://archive.ics.uci.edu/dataset/162/forest+fires) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/optimizing_model_prediction.ipynb) | 🏷️ `machine-learning` `forward-selection` `backward-selection`
 
 
 <details>
 <summary><b>Predicting Employee Productivity</b></summary>
 <br>
 <br>
-This project predicts productivity of garment factory employees using a model of <b>DecisionTreeClassifier() and RandomForestClassifier()</b> to get the strongest predictors. The <a href="https://archive.ics.uci.edu/ml/datasets/Productivity+Prediction+of+Garment+Employees">dataset</a> is from the UCI Machine Learning Repository which includes several aspects from day, team number, up to standard minute value for a task and incentive. This could give insights to managers regarding aspects that can influence actual productivity compared to the target, from time spent for a garment, up to incentives and over-working time.
+This project predicts productivity of garment factory employees using a model of <b>DecisionTreeClassifier() and RandomForestClassifier()</b> to get the strongest predictors. The dataset is from the UCI Machine Learning Repository which includes several aspects from day, team number, up to standard minute value for a task and incentive. This could give insights to managers regarding aspects that can influence actual productivity compared to the target, from time spent for a garment, up to incentives and over-working time.
 </details>
 
-🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_employee_productivity.ipynb) | 🏷️`machine-learning` `random-forest`
+🔗[Dataset](https://archive.ics.uci.edu/ml/datasets/Productivity+Prediction+of+Garment+Employees) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_employee_productivity.ipynb) | 🏷️`machine-learning` `random-forest`
 
 <details>
 <summary><b>Predicting Heart Disease</b></summary>
 <br>
 <br>
-This project predicts a patient of getting a heart disease from several features by using k-Nearest Neighbors (k-NN). The <a href="https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction">dataset</a> includes relevant information for each patient, from their personal information up to relevant medical data.
+This project predicts a patient of getting a heart disease from several features by using k-Nearest Neighbors (k-NN). The dataset includes relevant information for each patient, from their personal information up to relevant medical data.
 </details>
 
-🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_heart_disease.ipynb) | 🏷️`machine-learning` `k-nearest-neighbors`
+🔗[Dataset](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_heart_disease.ipynb) | 🏷️`machine-learning` `k-nearest-neighbors`
