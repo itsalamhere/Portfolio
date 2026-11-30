@@ -209,7 +209,7 @@ I've been creating projects in healthcare and business, from data to insights th
 <summary><b>COVID-19 Spread in the United States</b></summary>
 <br>
 <br>
-<ul><li>This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from a dataset shared by <a href=https://github.com/OpportunityInsights/EconomicTracker>Opportunity Insights Economic Tracker</a>, with data sourced from New York Times (NYT), Centers for Disease Control and Prevention (CDC), and John Hopkins University (JHU). The dashboard consists of: <br>
+This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from a dataset shared by Opportunity Insights Economic Tracker, with data sourced from New York Times (NYT), Centers for Disease Control and Prevention (CDC), and John Hopkins University (JHU). The dashboard consists of: <br>
 
 <ul><li> top N (adjustable, 1-10) states with highest new cases of COVID-19 on a chosen day,</li> 
 <li>options to look for a specific state by clicking on the state map,</li>
@@ -217,7 +217,7 @@ I've been creating projects in healthcare and business, from data to insights th
 </ul>
 </details>
 
-🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/COVID-19SpreadMapintheUnitedStates/Dashboard1) | 🏷️`data-analyst` `data-visualization` `dashboard`
+🔗[Dataset](https://github.com/OpportunityInsights/EconomicTracker) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/COVID-19SpreadMapintheUnitedStates/Dashboard1) | 🏷️`data-analyst` `data-visualization` `dashboard`
 
 
 <details>
@@ -229,7 +229,6 @@ I've been creating projects in healthcare and business, from data to insights th
 </details>
 
 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/analyzing-covid-rna-sequences.ipynb) | 🏷️`biopython` `bioinformatics`
-
 
 
 <details>
@@ -246,7 +245,7 @@ This project predicts patients of Hepatitis C based on a <a href="https://www.ka
 <summary><b>Predicting MVPs in NBA Seasons</b></summary>
 <br>
 <br>
-This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: collecting the data via web scraping in the <a href="www.basketball-reference.com">website</a>, data cleaning for training model purposes, and MVP predictions using three models of machine learning: <b>Ridge(), RandomForest(), and GradientBoosting()</b>b>
+This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: collecting the data via web scraping from basketball-reference.com, data cleaning for training model purposes, and MVP predictions using three models of machine learning: <b>Ridge(), RandomForest(), and GradientBoosting()</b>
 </details>
 
 🔗[GitHub](https://github.com/itsalamhere/predicting-mvp-in-nba-seasons/tree/main) | nbviewer: 🔗[1-web_scraping](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/1-web_scraping.ipynb) 🔗[2-data_cleaning](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/2-data_cleaning.ipynb) 🔗[3-mvp_pred](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/3-mvp_predictions.ipynb) | 🏷️`web-scraping` `machine-learning` `real-world-data`
@@ -255,13 +254,10 @@ This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: co
 <summary><b>Detecting Pneumonia in X-Ray Images</b></summary>
 <br>
 <br>
-This project detect patients with pneumonia through a dataset of patients' <a href="https://dsserver-prod-resources-1.s3.amazonaws.com/cnn/xray_dataset.tar.gz">X-Ray images</a> by utilizing Deep Learning, specifically convolutional neural network <b>Convolutional Neural Network (CNN)</b> and Transfer Learning of <b>ResNet50V2</b>. 
+This project detect patients with pneumonia through a dataset of patients' X-Ray images by utilizing Deep Learning, specifically convolutional neural network <b>Convolutional Neural Network (CNN)</b> and Transfer Learning of <b>ResNet50V2</b>. 
 </details>
 
-
-
-
-🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/detecting_pneumonia_in_xray_images.ipynb) | 🏷️`deep-learning` `transfer-learning` `biomedical-image-processing` 
+🔗[Dataset](https://dsserver-prod-resources-1.s3.amazonaws.com/cnn/xray_dataset.tar.gz) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/detecting_pneumonia_in_xray_images.ipynb) | 🏷️`deep-learning` `transfer-learning` `biomedical-image-processing` 
 
 <details>
 <summary><b>Classifying Real and Fake Disaster Tweets</b></summary>
@@ -276,19 +272,19 @@ This project classifies real and fake disaster tweets through natural language p
 <summary><b>Time-Series Trade Forecasting</b></summary>
 <br>
 <br>
-This project forecasts future trades of stocks in <a href="https://www.kaggle.com/datasets/arashnic/time-series-forecasting-with-yahoo-stock-price">Yahoo! Stock Price</a> using deep learning models: <b>Recurrent Neural Network `RNN()`, Long-Short Term Memory `LSTM()`, and convolutional layer `Conv1D()`</b> along with hyerparameter tuning to optimize the model's accuracy in forecasting. 
+This project forecasts future trades of stocks in Yahoo! Stock Price using deep learning models: <b>Recurrent Neural Network `RNN()`, Long-Short Term Memory `LSTM()`, and convolutional layer `Conv1D()`</b> along with hyerparameter tuning to optimize the model's accuracy in forecasting. 
 </details>
 
-🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/time-series_trade_forecasting.ipynb) | 🏷️`deep-learning` `sequence-models`
+🔗[Dataset](https://www.kaggle.com/datasets/arashnic/time-series-forecasting-with-yahoo-stock-price) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/time-series_trade_forecasting.ipynb) | 🏷️`deep-learning` `sequence-models`
 
 <details>
 <summary><b>Predicting Listing Gains of the Indian IPO Market</b></summary>
 <br>
 <br>
-This project predicts companies that has listing gains across the Indian IPO market from a dataset of <a href="https://www.moneycontrol.com/ipo/listed-ipos/?classic=true">moneycontrol</a> consisting of company names with its issues size and price and subscriptions from several entities. It begins from data exploration and visualization, treatment of outliers, and defining the classification model with deep neural network.
+This project predicts companies that has listing gains across the Indian IPO market from a dataset of moneycontrol consisting of company names with its issues size and price and subscriptions from several entities. It begins from data exploration and visualization, treatment of outliers, and defining the classification model with deep neural network.
 </details>
 
-🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_listing_gains_in_indian_ipo_market.ipynb) | 🏷️`deep-learning` `neural-network`
+🔗[Dataset](https://www.moneycontrol.com/ipo/listed-ipos/?classic=true) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_listing_gains_in_indian_ipo_market.ipynb) | 🏷️`deep-learning` `neural-network`
 
 <details>
 <summary><b>Classifying Heart Disease</b></summary>
