@@ -96,7 +96,7 @@ I've been creating projects in healthcare and business, from data to insights th
 <li>Added total sales and profit by month, filter of order map by regions, and transaction details, with 10+ metrics and 6 parameters to explore insights further and enable ad-hoc data requests. </li></ul>
 </details>
 
-🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DataCo-Supply-Chain/OrderDistribution) 🏷️`e-commerce` `supply-chain` `big-data` `tableau`
+🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DataCo-Supply-Chain/OrderDistribution) | 🏷️`e-commerce` `supply-chain` `big-data` `tableau`
 
 <details>
 <summary><b>Dashboard of Pharma Sales: Kimia Farma, Indonesia</b></summary>
@@ -162,7 +162,7 @@ I've been creating projects in healthcare and business, from data to insights th
 <li>Showcased insights by data analysis in SQL (BigQuery) such as total records in research by state and city, and most-funded research by therapeutic areas, products, manufacturing companies, and NCREs or institutions </li></ul>
 </details>
 
-🔗[`Dataset`](https://openpaymentsdata.cms.gov/) 🔗[`Github`](https://github.com/itsalamhere/research-payments-ncre-2023/blob/main/README.md) 🔗`nbviewer`: [`01-data-cleaning`](https://nbviewer.org/github/itsalamhere/research-payments-ncre-2023/blob/main/01-data-cleaning.ipynb) [`02-data-analysis-bigquery`](https://nbviewer.org/github/itsalamhere/research-payments-ncre-2023/blob/main/02-data-analysis-bigquery.ipynb) 🔗`Tableau`: [`03-research-payments-NCRE-2023`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/research-payments-NCRE-2023/ResearchPayments2023-NCREs) | 🏷️`healthcare` `RnD` `CMS` `real-world-data` `BigQuery` `Python` `Tableau`
+🔗[`Dataset`](https://openpaymentsdata.cms.gov/) 🔗[`Github`](https://github.com/itsalamhere/research-payments-ncre-2023/blob/main/README.md) 🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/research-payments-NCRE-2023/ResearchPayments2023-NCREs) | 🏷️`healthcare` `RnD` `CMS` `real-world-data` `BigQuery` `Python` `Tableau`
 
 <details>
 <summary><b>Product Segmentation and Customer Classification in an Online Retail Company</b></summary>
@@ -195,8 +195,7 @@ I've been creating projects in healthcare and business, from data to insights th
 <li>Conducted large-scale data cleaning of drug reviews, implementing HIPAA-compliant workflows to protect patient privacy, and streamlined drug names into three new columns of drug brands, usages, and generic names </li></ul>
 </details>
 
-🔗[`Dataset`](https://data.mendeley.com/datasets/64cc5w5dxy/1) 🔗[`Github`](https://github.com/itsalamhere/drug-reviews) 🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DrugReviews-bigquery/drug-reviews-bigquery) 🔗`nbviewer`: 
-[`01-EDA`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/01-EDA-and-data-cleaning.ipynb) [`02-postgresql`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/02-import-csv-to-postgresql.ipynb) [`03-dashboard`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/03-dashboard-of-drug-reviews.ipynb) [`04-sentiment-pred`](http://nbsanity.com/static/b1bbbf35ad4b1b11d37b82ebc47586eb/04-sentiment-prediction.html) | 🏷️`big-data` `data-cleaning` `Python` `PostgreSQL` `BigQuery` `Tableau` `natural-language-processing`
+🔗[`Dataset`](https://data.mendeley.com/datasets/64cc5w5dxy/1) 🔗[`Github`](https://github.com/itsalamhere/drug-reviews) 🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DrugReviews-bigquery/drug-reviews-bigquery) 🔗`nbviewer`:[`nbsaanity (for sentiment-pred`](http://nbsanity.com/static/b1bbbf35ad4b1b11d37b82ebc47586eb/04-sentiment-prediction.html) | 🏷️`big-data` `data-cleaning` `Python` `PostgreSQL` `BigQuery` `Tableau` `natural-language-processing`
 
 <details>
 <summary><b>Revenue Prediction via Customer Lifetime Values (CLV)</b></summary>
