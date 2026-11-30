@@ -2,81 +2,110 @@
 
 [<img src="assets/icon_Tableau.png" width="75" height="75" />](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes)       [<img src="assets/icon_Github.png" width="75" height="75" />](https://github.com/itsalamhere)      [<img src="assets/icon_LinkedIn.png" width="75" height="75" />](https://www.linkedin.com/in/mohamadalamsyah/)
 
-Hello!👋 I'm Alam, a biomedical engineering fresh graduate from Indonesia 🇮🇩 I've been creating projects in healthcare, business, and more along the journey--all of which are compiled here. Thanks for checking in, and hope you enjoy!
+Hello!👋 I'm Alam, a biomedical engineering graduate from Indonesia 🇮🇩 
+
+I've been creating projects in healthcare and business, from data to insights that help--all of which are compiled here. Thanks for checking in, and hope you enjoy!
 
 <details>
 <summary><b>Hospital Inpatient Discharges New York, 2020-2023</b></summary>
-<br></br>
+<br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png">
-<br></br>
+<br>
 <ul><li>Developed a dashboard from 8.4M+ data of de-identified hospital inpatient discharges in New York with Tableau to explore insights, featuring patient demographics, diagnosis by coding system, patient flow overview </li>
 <li>Calculated three metrics with YoY growth in healthcare quality: Length of Stay, Emergency Department, and Total Covered Cost, mapped groups of diagnosis by ICD-10-CM body system for health workers, and created filters to enable further details, notably hospital service areas, discharge year, patient cohort, and demographics </li></ul>
 </details>
 
-🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
+🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) | 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
+
+<details>
+<summary><b>Influencer Marketing Campaign Dashboard</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/influencer-marketing-campaign/influencer-marketing-campaign.png">
+<br>
+<ul><li>Developed a dashboard from a 4-year data of influencers marketing campaign in Excel to track quarterly performance with notable metrics such as Conversion Rate, ROI, and ROAS </li>
+<li>Grouped the data with PowerQuery into tables by 3 different categories of Platform, Influencers Category, and Campaign Type, added dropdowns and slicers to provide baselines, filter individual charts, and compare metrics </li></ul>
+</details>
+
+🔗[`Dataset`](https://www.kaggle.com/datasets/tfisthis/influencer-marketing-roi-dataset) [`Report`](https://drive.google.com/file/d/1FpND_NHQsOgmLXp4d_Jsp0XDDYey6OXb/view?usp=sharing) | 🏷️`data-analysis` `marketing` `Excel` `PowerQuery`
+
+<details>
+<summary><b>Market Research: AI Startup in Skincare At Malaysia</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/market-research-AI-skincare-startup/market-research-dashboard-excel.png">
+<br>
+<ul><li>Designed a dashboard in Excel from 5,000+ responses across Malaysia to check for brand awareness in AI skincare start-up, along with addressing pain points and preferences in buying skincare for market research </li>
+<li>Proposed data-driven recommendations on both product development and marketing for AI skincare start-up from visualized responses of 19 skin types, 15 ingredient preferences, 8 product channels, and 5 marketplaces </li></ul>
+</details>
+
+🔗[`Dataset`](https://www.kaggle.com/datasets/mhazlimi/skincare-survey-among-malaysian-2021-2022) [`Python`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/market-research-AI-skincare-data-cleaning.ipynb) [`Report`](https://drive.google.com/file/d/11Nbtca308ZUmB9pdmfXv6bjKhTwXpkTR/view) | 🏷️`data-analysis` `market-research` `excel` `PowerQuery` 
+
+<details>
+<summary><b>OLIST Dashboard: Customer Sales and Sellers Marketing Funnel</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-customer-sales.png">
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-sellers-marketing-funnel.png">
+<br>
+<ul><li>Conducted data processing and cohort analysis from 10+ relational e-commerce datasets in customers sales and sellers marketing funnel with Python to uncover behavioral and sales insights </li>
+<li>Proceeded to built two different dashboards in Tableau aimed towards insights for user acquisition, featuring 9 KPIs with MoM and QoQ, demographics, sales growth by product categories, landing pages, acquisition channels, and sales representatives </li></ul>
+</details>
+
+🔗[`Dataset`](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) `Python:` [`EDA-and-data-cleaning`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/olist-dashboard/EDA-and-data-cleaning.ipynb) [`data-analysis`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/olist-dashboard/data-analysis.ipynb) | [`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/olist-dashboard/CustomerSales) | 🏷️ `e-commerce` `real-world-data` `python` `tableau`
 
 
+<details>
+<summary><b>Airline Loyalty Programs Dashboard</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/airline-loyalty-programs/airline-loyalty-programs.png">
+<br>
+<ul><li>Developed a dashboard in Tableau from a 6-year loyalty history and flight activity data of a fictitious airline in Canada to display segments and behavior in 4,000 registered customers </li>
+<li>Assembled visuals of customer segmentation by six variables, demographics, quarterly cohort analysis, booked flights and points, and scorecards for metrics of revenue, CLV, and churn rate </li></ul>
+</details>
 
+🔗[`Dataset`](https://www.kaggle.com/datasets/agungpambudi/airline-loyalty-campaign-program-impact-on-flights) [`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/airline-loyalty-programs/Amethyst-Airlines) | 🏷️`subscription` `airline-data` `tableau`
 
-### Influencer Marketing Campaign Dashboard
-#### 🔗[`Dataset`](https://www.kaggle.com/datasets/tfisthis/influencer-marketing-roi-dataset) [`Report`](https://drive.google.com/file/d/1FpND_NHQsOgmLXp4d_Jsp0XDDYey6OXb/view?usp=sharing) 🏷️`data-analysis` `marketing` `Excel` `PowerQuery`
+<details>
+<summary><b>E-Commerce Sales Dashboard, Ruby Goods</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ecommerce-sales-excel/ecommerce-sales-excel.png">
+<br>
+<ul><li>Transformed 40,000+ e-commerce sales in four product categories into a dashboard in Excel tracking sales and shipping metrics </li>
+<li>Conducted data analysis through PivotTable, created three slicers to filter data further, and streamlined the layouts for a user-friendly dashboard </li>
+<li>Visualized total metrics by customer segments, top 10 countries with highest total sales and profit, and total sales by product </li></ul>
+</details>
 
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/influencer-marketing-campaign/influencer-marketing-campaign.png)
+🔗[`Excel`](https://1drv.ms/x/c/b036261636753096/ESauUFaaKbpEi41YXfd4qX0BjUHOaP0cHxV08j_lQyXd7A?e=JOtZzS) | 🏷️`sales` `e-commerce` `excel`
 
-- Developed a dashboard from a 4-year data of influencers marketing campaign in Excel to track quarterly performance with notable metrics such as Conversion Rate, ROI, and ROAS
-- Grouped the data with PowerQuery into tables by 3 different categories of Platform, Influencers Category, and Campaign Type, added dropdowns and slicers to provide baselines, filter individual charts, and compare metrics
+<details>
+<summary><b>Inventory and Sales Dashboard: shop.arianagrande.com</b></summary>
+<br>
+<img src="(https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ariana-grande-merch-inventory/inventory-and-sales-dashboard-00.png)">
+<br>
+<ul><li>Developed a dashboard in Power BI from 800K+ real-time data to track inventory changes of a singer's merch shop from Shopify after the latest album release </li>
+<li>Calculated metrics of total estimated sales and number of products, along with creating filters of product search, album era, product type </li>
+<li>Visualized total sales and sold items by day, total sales by product and product type, and histories of inventory restocks </li></ul>
+</details>
 
-### Market Research: AI Startup in Skincare At Malaysia
-#### 🔗[`Dataset`](https://www.kaggle.com/datasets/mhazlimi/skincare-survey-among-malaysian-2021-2022) [`Python`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/market-research-AI-skincare-data-cleaning.ipynb) [`Report`](https://drive.google.com/file/d/11Nbtca308ZUmB9pdmfXv6bjKhTwXpkTR/view) 🏷️`data-analysis` `market-research` `excel` `PowerQuery` 
+🔗[`Dataset`](https://www.kaggle.com/datasets/madroscla/ariana-grande-webstore-inventory) [`nbviewer`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/ariana-grande-merch-inventory/EDA-and-data-processing.ipynb) 🏷️`shopify` `inventory` `real-world-data` `power-bi`
 
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/market-research-AI-skincare-startup/market-research-dashboard-excel.png)
+<details>
+<summary><b>DataCo Supply Chain Dashboard</b></summary>
+<br>
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/dataco-supply-chain/dataco-supply-chain.png">
+<br>
+<ul><li>Transformed 180,000+ transactions in a supply chain of clothing, sports, and electronic supplies, into three dashboards visualizing distributions of orders, customers, shipping, and products. </li>
+<li>Added total sales and profit by month, filter of order map by regions, and transaction details, with 10+ metrics and 6 parameters to explore insights further and enable ad-hoc data requests. </li></ul>
+</details>
 
-- Designed a dashboard in Excel from 5,000+ responses across Malaysia to check for brand awareness in AI skincare start-up, along with addressing pain points and preferences in buying skincare for market research
-- Proposed data-driven recommendations on both product development and marketing for AI skincare start-up from visualized responses of 19 skin types, 15 ingredient preferences, 8 product channels, and 5 marketplaces
+🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DataCo-Supply-Chain/OrderDistribution) 🏷️`e-commerce` `supply-chain` `big-data` `tableau`
 
-### OLIST Dashboard: Customer Sales and Sellers Marketing Funnel
-#### 🔗[`Dataset`](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) `Python:` [`EDA-and-data-cleaning`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/olist-dashboard/EDA-and-data-cleaning.ipynb) [`data-analysis`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/olist-dashboard/data-analysis.ipynb) | [`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/olist-dashboard/CustomerSales) 🏷️ `e-commerce` `real-world-data` `python` `tableau`
-
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-customer-sales.png)
-
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/olist-dashboard/olist-sellers-marketing-funnel.png)
-
-- Conducted data processing and cohort analysis from 10+ relational e-commerce datasets in customers sales and sellers marketing funnel with Python to uncover behavioral and sales insights
-- Proceeded to built two different dashboards in Tableau aimed towards insights for user acquisition, featuring 9 KPIs with MoM and QoQ, demographics, sales growth by product categories, landing pages, acquisition channels, and sales representatives
-
-### Airline Loyalty Programs Dashboard
-#### 🔗[`Dataset`](https://www.kaggle.com/datasets/agungpambudi/airline-loyalty-campaign-program-impact-on-flights) [`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/airline-loyalty-programs/Amethyst-Airlines) 🏷️`subscription` `airline-data` `tableau`
-
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/airline-loyalty-programs/airline-loyalty-programs.png)
-
-- Developed a dashboard in Tableau from a 6-year loyalty history and flight activity data of a fictitious airline in Canada to display segments and behavior in 4,000 registered customers
-- Assembled visuals of customer segmentation by six variables, demographics, quarterly cohort analysis, booked flights and points, and scorecards for metrics of revenue, CLV, and churn rate
-
-### E-Commerce Sales Dashboard, Ruby Goods
-#### 🔗[`Excel`](https://1drv.ms/x/c/b036261636753096/ESauUFaaKbpEi41YXfd4qX0BjUHOaP0cHxV08j_lQyXd7A?e=JOtZzS) 🏷️`sales` `e-commerce` `excel`
-
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ecommerce-sales-excel/ecommerce-sales-excel.png)
-
-- Transformed 40,000+ e-commerce sales in four product categories into a dashboard in Excel tracking sales and shipping metrics
-- Conducted data analysis through PivotTable, created three slicers to filter data further, and streamlined the layouts for a user-friendly dashboard
-- Visualized total metrics by customer segments, top 10 countries with highest total sales and profit, and total sales by product
-
-### Inventory and Sales Dashboard: shop.arianagrande.com
-#### 🔗[`Dataset`](https://www.kaggle.com/datasets/madroscla/ariana-grande-webstore-inventory) [`nbviewer`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/ariana-grande-merch-inventory/EDA-and-data-processing.ipynb) 🏷️`shopify` `inventory` `real-world-data` `power-bi`
-
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/ariana-grande-merch-inventory/inventory-and-sales-dashboard-00.png)
-
-- Developed a dashboard in Power BI from 800K+ real-time data to track inventory changes of a singer's merch shop from Shopify after the latest album release
-- Calculated metrics of total estimated sales and number of products, along with creating filters of product search, album era, product type
-- Visualized total sales and sold items by day, total sales by product and product type, and histories of inventory restocks
-
-### DataCo Supply Chain Dashboard
-#### 🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DataCo-Supply-Chain/OrderDistribution) 🏷️`e-commerce` `supply-chain` `big-data` `tableau`
-
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/dataco-supply-chain/dataco-supply-chain.png)
-
-- Transformed 180,000+ transactions in a supply chain of clothing, sports, and electronic supplies, into three dashboards visualizing distributions of orders, customers, shipping, and products.
-- Added total sales and profit by month, filter of order map by regions, and transaction details, with 10+ metrics and 6 parameters to explore insights further and enable ad-hoc data requests.
+<details>
+<summary><b>___</b></summary>
+<br>
+<img src="___">
+<br>
+<ul><li>___ </li>
+<li>___ </li></ul>
+</details>
 
 ### Dashboard of Pharma Sales: Kimia Farma, Indonesia
 #### 🔗[`Looker`](https://lookerstudio.google.com/u/0/reporting/1e26a0ae-fa0e-4357-8fee-8af1d2484a87/page/O4raE) 🏷️`dashboarding` `pharma` `looker`
@@ -86,6 +115,16 @@ Hello!👋 I'm Alam, a biomedical engineering fresh graduate from Indonesia 🇮
 - Developed a dashboard in Looker Studio for drug sales of a pharmacy retail company using a 4-year period dataset of 600,000+ anonymized transactions in 1,762 branches across Indonesia
 - Displayed 5 metrics aimed towards cross-functional stakeholders such as average ratings, total sales, and top product by profit, along with filters on year period, city, provinces, and main islands
 
+
+<details>
+<summary><b>___</b></summary>
+<br>
+<img src="___">
+<br>
+<ul><li>___ </li>
+<li>___ </li></ul>
+</details>
+
 ### SportsLogs: Sports Logging Web App Dashboard
 #### 🔗 [`nbviewer`](https://nbviewer.org/github/itsalamhere/sports-logs/blob/main/notebook/EDA-and-data-processing.ipynb) [`Github`](https://github.com/itsalamhere/sports-logs) [`Streamlit`](https://sports-logs-ycdcdsxzjxlppdp3zrjxao.streamlit.app/) 🏷️`data-visualization` `dashboarding` `web-development` `sport` `Python` `Streamlit`  
 
@@ -94,6 +133,16 @@ Hello!👋 I'm Alam, a biomedical engineering fresh graduate from Indonesia 🇮
 - Processed 10+ datasets (mainly in JSON format) from biometrics sensor of FitBit, and developed a web-app dashboard with matplotlib and Streamlit in Python to track performance of 16 athletes across 5 months
 - Created a total of 24 functions for data cleaning and data visualization in both by individual and by team, showcasing physiological metrics such as sleep stages, active minutes, HR zones, and SRPE by sport activities
 
+
+<details>
+<summary><b>___</b></summary>
+<br>
+<img src="___">
+<br>
+<ul><li>___ </li>
+<li>___ </li></ul>
+</details>
+
 ### Alam's Productivity Tracker
 #### 🔗[`Looker`](https://lookerstudio.google.com/reporting/a13a8300-6ec0-4c8e-a750-ca3b258f59fd/page/bJDYE) 🏷️`dashboarding` `personal-project` `looker`
 
@@ -101,6 +150,16 @@ Hello!👋 I'm Alam, a biomedical engineering fresh graduate from Indonesia 🇮
 
 - Conducted 2+ years worth of data entry in productivity metrics such as Pomodoro sessions, task chunks, and notable milestones from progress archive in a study-streaming platform
 - Transformed the data into a dashboard with Google Sheet and Google Looker Studio with charts such as cumulative progress by chunks and read books sorted by recent date.
+
+
+<details>
+<summary><b>___</b></summary>
+<br>
+<img src="___">
+<br>
+<ul><li>___ </li>
+<li>___ </li></ul>
+</details>
 
 ### YouTube Metrics Web App Dashboard
 #### 🔗[`Github`](https://github.com/itsalamhere/YT-dashboard-streamlit) [`Streamlit`](https://yt-dashboard-app-k5smefz5gaj39bweayxre2.streamlit.app/) 🏷️`data-visualization` `dashboarding` `web-development` `marketing` `business` `YouTube` `Python` `Streamlit`  
