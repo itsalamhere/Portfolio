@@ -1,21 +1,19 @@
 # 🧑‍💻Data Science Portfolio by Mohamad Alamsyah
 
-[<img src="assets/icon_Tableau.png" width="120" height="120" />](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes) [<img src="assets/icon_Github.png" width="120" height="120" />](https://github.com/itsalamhere) [<img src="assets/icon_LinkedIn.png" width="120" height="120" />](https://www.linkedin.com/in/mohamadalamsyah/)
+[<img src="assets/icon_Tableau.png" width="75" height="75" />](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes)       [<img src="assets/icon_Github.png" width="75" height="75" />](https://github.com/itsalamhere)      [<img src="assets/icon_LinkedIn.png" width="75" height="75" />](https://www.linkedin.com/in/mohamadalamsyah/)
 
 Hello!👋 I'm Alam, a biomedical engineering fresh graduate from Indonesia 🇮🇩 I've been creating projects in healthcare, business, and more along the journey--all of which are compiled here. Thanks for checking in, and hope you enjoy!
 
 <details>
 <summary><b>Hospital Inpatient Discharges New York, 2020-2023</b></summary>
-
-🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
   
-<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png" width="1920" height="1080">
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png">
 
 <ul><li>Developed a dashboard from 8.4M+ data of de-identified hospital inpatient discharges in New York with Tableau to explore insights, featuring patient demographics, diagnosis by coding system, patient flow overview </li>
 <li>Calculated three metrics with YoY growth in healthcare quality: Length of Stay, Emergency Department, and Total Covered Cost, mapped groups of diagnosis by ICD-10-CM body system for health workers, and created filters to enable further details, notably hospital service areas, discharge year, patient cohort, and demographics </li></ul>
 </details>
 
-  
+🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
 
 
 
