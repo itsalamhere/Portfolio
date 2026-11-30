@@ -151,7 +151,7 @@ I've been creating projects in healthcare and business, from data to insights th
 <li>Featuring Google Sheets for data processing towards final outputs, Google Docs for letter generation, Google App Scripts for search engine by National ID and dynamic markdown in Google Forms, and Google Drive for data storage grouped per medical provider </li></ul>
 </details>
 
-🔗📽️[`Loom`](https://www.loom.com/share/6d38b47cc3ca48c6b9edf49bea05985e) | 🏷️`data-platform` `automation` `google-sheets` `google-app-script`
+🔗[`Loom`](https://www.loom.com/share/6d38b47cc3ca48c6b9edf49bea05985e) | 🏷️`data-platform` `automation` `google-sheets` `google-app-script`
 
 <details>
 <summary><b>Research Payments of Non-Covered Recipient Entity (NCRE) in the United States 2023</b></summary>
@@ -196,7 +196,7 @@ I've been creating projects in healthcare and business, from data to insights th
 </details>
 
 🔗[`Dataset`](https://data.mendeley.com/datasets/64cc5w5dxy/1) 🔗[`Github`](https://github.com/itsalamhere/drug-reviews) 🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/DrugReviews-bigquery/drug-reviews-bigquery) 🔗`nbviewer`: 
-[`01-EDA-and-data-cleaning`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/01-EDA-and-data-cleaning.ipynb) [`02-import-csv-to-postgresql`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/02-import-csv-to-postgresql.ipynb) [`03-dashboard-of-drug-reviews`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/03-dashboard-of-drug-reviews.ipynb) [`04-sentiment-prediction`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/04-sentiment-prediction.ipynb) 🔗[`New Link: nbsanity`](http://nbsanity.com/static/b1bbbf35ad4b1b11d37b82ebc47586eb/04-sentiment-prediction.html) | 🏷️`big-data` `data-cleaning` `Python` `PostgreSQL` `BigQuery` `Tableau` `natural-language-processing`
+[`01-EDA`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/01-EDA-and-data-cleaning.ipynb) [`02-postgresql`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/02-import-csv-to-postgresql.ipynb) [`03-dashboard`](https://nbviewer.org/github/itsalamhere/drug-reviews/blob/main/03-dashboard-of-drug-reviews.ipynb) [`04-sentiment-pred`](http://nbsanity.com/static/b1bbbf35ad4b1b11d37b82ebc47586eb/04-sentiment-prediction.html) | 🏷️`big-data` `data-cleaning` `Python` `PostgreSQL` `BigQuery` `Tableau` `natural-language-processing`
 
 <details>
 <summary><b>Revenue Prediction via Customer Lifetime Values (CLV)</b></summary>
@@ -207,7 +207,7 @@ I've been creating projects in healthcare and business, from data to insights th
 <li> The variables are extracted into 8 periods (each new period is made for every 2 months): 6-month window of data for features and the next 2-months of total revenue per customer as labels. </li></ul>
 </details>
 
-🔗[`Github`](https://github.com/itsalamhere/revenue-prediction/tree/main) 🔗`nbviewer`: [`01-EDA-and-data-cleaning`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/01-EDA-and-data-cleaning.ipynb) [`02-data-visualization`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/02-data-visualization.ipynb) [`03-feature-engineering`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/03-feature-engineering.ipynb) [`04-revenue-prediction`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/04-revenue-prediction.ipynb) | 🏷️`big-data` `time-series-data` `forecasting` `machine-learning` 
+🔗[`Github`](https://github.com/itsalamhere/revenue-prediction/tree/main) 🔗`nbviewer`: [`01-EDA`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/01-EDA-and-data-cleaning.ipynb) [`02-data-viz`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/02-data-visualization.ipynb) [`03-feature-eng`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/03-feature-engineering.ipynb) [`04-revenue-pred`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/04-revenue-prediction.ipynb) | 🏷️`big-data` `time-series-data` `forecasting` `machine-learning` 
 
 ---
 
