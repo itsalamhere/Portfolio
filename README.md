@@ -1,6 +1,6 @@
 # 🧑‍💻Data Science Portfolio by Mohamad Alamsyah
 
-[<img src="assets/icon_Tableau.png" width="75" height="75" />](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes) | [<img src="assets/icon_Github.png" width="75" height="75" />](https://github.com/itsalamhere) | [<img src="assets/icon_LinkedIn.png" width="75" height="75" />](https://www.linkedin.com/in/mohamadalamsyah/)
+[<img src="assets/icon_Tableau.png" width="75" height="75" />](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes) [<img src="assets/icon_Github.png" width="75" height="75" />](https://github.com/itsalamhere) [<img src="assets/icon_LinkedIn.png" width="75" height="75" />](https://www.linkedin.com/in/mohamadalamsyah/)
 
 Hello!👋 I'm Alam, a biomedical engineering graduate from Indonesia 🇮🇩 
 
