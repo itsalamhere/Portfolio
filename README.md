@@ -1,16 +1,24 @@
 # 🧑‍💻Data Science Portfolio by Mohamad Alamsyah
 
-## [`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes) | [`GitHub`](https://github.com/itsalamhere) | [`LinkedIn`](https://www.linkedin.com/in/mohamadalamsyah/) >> [`Project Summary (DAxPM)`](https://www.linkedin.com/in/mohamadalamsyah/details/projects/)
+[<img src="assets/icon_Tableau.png" width="120" height="120" />](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes) [<img src="assets/icon_Github.png" width="120" height="120" />](https://github.com/itsalamhere) [<img src="assets/icon_LinkedIn.png" width="120" height="120" />](https://www.linkedin.com/in/mohamadalamsyah/)
 
 Hello!👋 I'm Alam, a biomedical engineering fresh graduate from Indonesia 🇮🇩 I've been creating projects in healthcare, business, and more along the journey--all of which are compiled here. Thanks for checking in, and hope you enjoy!
 
-### Hospital Inpatient Discharges New York, 2020-2023
-#### 🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
+<details>
+<summary><b>Hospital Inpatient Discharges New York, 2020-2023</b></summary>
 
-![screenshot](https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png)
+🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges) 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
+  
+<img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png" width="1920" height="1080">
 
-- Developed a dashboard from 8.4M+ data of de-identified hospital inpatient discharges in New York with Tableau to explore insights, featuring patient demographics, diagnosis by coding system, patient flow overview
-- Calculated three metrics with YoY growth in healthcare quality: Length of Stay, Emergency Department, and Total Covered Cost, mapped groups of diagnosis by ICD-10-CM body system for health workers, and created filters to enable further details, notably hospital service areas, discharge year, patient cohort, and demographics
+<ul><li>Developed a dashboard from 8.4M+ data of de-identified hospital inpatient discharges in New York with Tableau to explore insights, featuring patient demographics, diagnosis by coding system, patient flow overview </li>
+<li>Calculated three metrics with YoY growth in healthcare quality: Length of Stay, Emergency Department, and Total Covered Cost, mapped groups of diagnosis by ICD-10-CM body system for health workers, and created filters to enable further details, notably hospital service areas, discharge year, patient cohort, and demographics </li></ul>
+</details>
+
+  
+
+
+
 
 ### Influencer Marketing Campaign Dashboard
 #### 🔗[`Dataset`](https://www.kaggle.com/datasets/tfisthis/influencer-marketing-roi-dataset) [`Report`](https://drive.google.com/file/d/1FpND_NHQsOgmLXp4d_Jsp0XDDYey6OXb/view?usp=sharing) 🏷️`data-analysis` `marketing` `Excel` `PowerQuery`
