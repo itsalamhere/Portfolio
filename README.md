@@ -1,13 +1,13 @@
 # 🧑‍💻Data Science Portfolio by Mohamad Alamsyah
 
-[<img src="assets/icon_Tableau.png" width="75" height="75" />](https://public.tableau.com/app/profile/mohamad.alamsyah/vizzes) | [<img src="assets/icon_Github.png" width="75" height="75" />](https://github.com/itsalamhere) | [<img src="assets/icon_LinkedIn.png" width="75" height="75" />](https://www.linkedin.com/in/mohamadalamsyah/)
-
 Hello!👋 I'm Alam, a biomedical engineering graduate from Indonesia 🇮🇩 
 
 I've been creating projects in healthcare and business, from data to insights that help support decisions in multiple teams--all of which are compiled here. Thanks for checking in, and hope you enjoy!
 
 <details>
 <summary><b>Hospital Inpatient Discharges New York, 2020-2023</b></summary>
+🔗<a href="https://public.tableau.com/app/profile/mohamad.alamsyah/viz/hospital-inpatient-discharges-NY-2020-2023/NY-Inpatient-Discharges">Tableau</a> | 🏷️`data-analysis` `dashboarding` `hospital` `Tableau`
+  
 <br>
 <img src="https://raw.githubusercontent.com/itsalamhere/itsalamhere.github.io/main/images/NY-inpatient-discharges/NY-inpatient-discharges.png">
 <br>
@@ -208,7 +208,36 @@ I've been creating projects in healthcare and business, from data to insights th
 
 🔗[`Github`](https://github.com/itsalamhere/revenue-prediction/tree/main) 🔗`nbviewer`: [`01-EDA`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/01-EDA-and-data-cleaning.ipynb) [`02-data-viz`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/02-data-visualization.ipynb) [`03-feature-eng`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/03-feature-engineering.ipynb) [`04-revenue-pred`](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/04-revenue-prediction.ipynb) | 🏷️`big-data` `time-series-data` `forecasting` `machine-learning` 
 
----
+<details>
+<summary><b>COVID-19 Spread in the United States</b></summary>
+<br>
+<img src="___">
+<br>
+<ul><li>This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from a dataset shared by [Opportunity Insights Economic Tracker](https://github.com/OpportunityInsights/EconomicTracker), with data sourced from New York Times (NYT), Centers for Disease Control and Prevention (CDC), and John Hopkins University (JHU). The dashboard consists of:
+
+- top N (adjustable, 1-10) states with highest new cases of COVID-19 on a chosen day, 
+- options to look for a specific state by clicking on the state map,
+- recent and current statistics of death, vaccination, and COVID-19 cases.
+</li></ul>
+</details>
+
+🔗[`Tableau`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/COVID-19SpreadMapintheUnitedStates/Dashboard1) | 🏷️`data-analyst` `data-visualization` `dashboard`
+
+
+
+
+<details>
+<summary><b>Analyzing COVID RNA Sequences 🧬🧪</b></summary>
+<br>
+<img src="___">
+<br>
+<ul><li>This project looks at COVID RNA sequences consists of reference first sample in Wuhan, China, Asia and also the first sample in North America, and two of emerging mutant variants on the period of time: Delta and Omicron. The project shows how to download and parse the target sequences, align them to find similarities towards the reference, and then applying alignments to find mismatches in the base sequences.</li>
+</ul>
+</details>
+
+🔗[`nbviewer`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/analyzing-covid-rna-sequences.ipynb) | 🏷️`biopython` `bioinformatics`
+
+
 
 <details>
 <summary><b>___</b></summary>
@@ -219,43 +248,9 @@ I've been creating projects in healthcare and business, from data to insights th
 <li>___ </li></ul>
 </details>
 
-### COVID-19 Spread in the United States 🗺️
-#### 🔗[`Tableau Public`](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/COVID-19SpreadMapintheUnitedStates/Dashboard1) 🏷️`data-analyst` `data-visualization` `dashboard`
-
-This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from a dataset shared by [Opportunity Insights Economic Tracker](https://github.com/OpportunityInsights/EconomicTracker), with data sourced from New York Times (NYT), Centers for Disease Control and Prevention (CDC), and John Hopkins University (JHU). The dashboard consists of:
-
-* top N (adjustable, 1-10) states with highest new cases of COVID-19 on a chosen day, 
-* options to look for a specific state by clicking on the state map,
-* recent and current statistics of death, vaccination, and COVID-19 cases.
 
 
-<details>
-<summary><b>___</b></summary>
-<br>
-<img src="___">
-<br>
-<ul><li>___ </li>
-<li>___ </li></ul>
-</details>
-
-
-### Analyzing COVID RNA Sequences 🧬🧪
-#### 🔗[`nbviewer`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/analyzing-covid-rna-sequences.ipynb) 🏷️`biopython` `bioinformatics`
-
-This project looks at COVID RNA sequences consists of reference first sample in Wuhan, China, Asia and also the first sample in North America, and two of emerging mutant variants on the period of time: Delta and Omicron. The project shows how to download and parse the target sequences, align them to find similarities towards the reference, and then applying alignments to find mismatches in the base sequences.
-
-<details>
-<summary><b>___</b></summary>
-<br>
-<img src="___">
-<br>
-<ul><li>___ </li>
-<li>___ </li></ul>
-</details>
-
-
-
-### Predicting Hepatitis C 🧪🩺🌟
+### 
 #### 🔗[`nbviewer`](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/classifying_hepatitis_c.ipynb) 🏷️`machine-learning` `healthcare-data`
 
 This project predicts patients of Hepatitis C based on a [dataset](https://www.kaggle.com/datasets/fedesoriano/hepatitis-c-dataset) of laboratory blood test using nine models of machine learning: [`RandomForest()`](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html), Support Vector Machine [`SVC()`](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html), up to [`GradientBoosting()`](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html) and [`VotingClassifier()`](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.VotingClassifier.html#sklearn.ensemble.VotingClassifier) 
