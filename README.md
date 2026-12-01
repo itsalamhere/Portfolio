@@ -177,7 +177,6 @@ I've been creating projects in healthcare and business, from data to insights th
 <details>
 <summary><b>A/B Testing: Commitment Check for Online Students in Udacity </b></summary>
 <br>
-<br>
 <ul><li>Created an experiment design towards a change in the website after clicking “Start Free Trial” at Udacity to filter out frustrated students while retaining paid users </li>
 <li>Conducted experiment analysis towards the data and chosen metrics of gross conversion and net conversion with statistical methods of  sanity checks, practical and statistical significance check, sign tests, and proposed recommendations and suggestions from the insights </li></ul>
 </details>
@@ -198,16 +197,14 @@ I've been creating projects in healthcare and business, from data to insights th
 <details>
 <summary><b>Revenue Prediction via Customer Lifetime Values (CLV)</b></summary>
 <br>
-<br>
-<ul><li>This project predicts revenue via customer lifetime values such as RFM, total quantity, and time-related variables on a dataset of [Online Retail](https://archive.ics.uci.edu/dataset/502/online+retail+ii) in UK.</li>
+<ul><li>This project predicts revenue via customer lifetime values such as RFM, total quantity, and time-related variables on a dataset of Online Retail in UK.</li>
 <li> The variables are extracted into 8 periods (each new period is made for every 2 months): 6-month window of data for features and the next 2-months of total revenue per customer as labels. </li></ul>
 </details>
 
-🔗[Github](https://github.com/itsalamhere/revenue-prediction/tree/main) nbviewer: 🔗[01-EDA](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/01-EDA-and-data-cleaning.ipynb) 🔗[02-data-viz](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/02-data-visualization.ipynb) 🔗[03-feature-eng](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/03-feature-engineering.ipynb) 🔗[04-revenue-pred](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/04-revenue-prediction.ipynb) | 🏷️`big-data` `time-series-data` `forecasting` `machine-learning` 
+🔗[Dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii) 🔗[Github](https://github.com/itsalamhere/revenue-prediction/tree/main) nbviewer: 🔗[01-EDA](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/01-EDA-and-data-cleaning.ipynb) 🔗[02-data-viz](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/02-data-visualization.ipynb) 🔗[03-feature-eng](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/03-feature-engineering.ipynb) 🔗[04-revenue-pred](https://nbviewer.org/github/itsalamhere/revenue-prediction/blob/main/04-revenue-prediction.ipynb) | 🏷️`big-data` `time-series-data` `forecasting` `machine-learning` 
 
 <details>
 <summary><b>COVID-19 Spread in the United States</b></summary>
-<br>
 <br>
 This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from a dataset shared by Opportunity Insights Economic Tracker, with data sourced from New York Times (NYT), Centers for Disease Control and Prevention (CDC), and John Hopkins University (JHU). The dashboard consists of: <br>
 
@@ -223,7 +220,6 @@ This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from
 <details>
 <summary><b>Analyzing COVID RNA Sequences 🧬🧪</b></summary>
 <br>
-<br>
 <ul><li>This project looks at COVID RNA sequences consists of reference first sample in Wuhan, China, Asia and also the first sample in North America, and two of emerging mutant variants on the period of time: Delta and Omicron. The project shows how to download and parse the target sequences, align them to find similarities towards the reference, and then applying alignments to find mismatches in the base sequences.</li>
 </ul>
 </details>
@@ -234,16 +230,14 @@ This project visualizes the spread of COVID-19 in the US daily in 2020-2023 from
 <details>
 <summary><b>Predicting Hepatitis C</b></summary>
 <br>
-<br>
-This project predicts patients of Hepatitis C based on a <a href="https://www.kaggle.com/datasets/fedesoriano/hepatitis-c-dataset">dataset</a> of laboratory blood test using nine models of machine learning, including <b>RandomForest(), SVC(), up to GradientBoosting() and VotingClassifier()</b>
+This project predicts patients of Hepatitis C based on a dataset of laboratory blood test using nine models of machine learning, including <b>RandomForest(), SVC(), up to GradientBoosting() and VotingClassifier()</b>
 </details>
 
-🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/classifying_hepatitis_c.ipynb) | 🏷️`machine-learning` `healthcare-data`
+🔗[Dataset](https://www.kaggle.com/datasets/fedesoriano/hepatitis-c-dataset) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/classifying_hepatitis_c.ipynb) | 🏷️`machine-learning` `healthcare-data`
 
 
 <details>
 <summary><b>Predicting MVPs in NBA Seasons</b></summary>
-<br>
 <br>
 This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: collecting the data via web scraping from basketball-reference.com, data cleaning for training model purposes, and MVP predictions using three models of machine learning: <b>Ridge(), RandomForest(), and GradientBoosting()</b>
 </details>
@@ -253,7 +247,6 @@ This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: co
 <details>
 <summary><b>Detecting Pneumonia in X-Ray Images</b></summary>
 <br>
-<br>
 This project detect patients with pneumonia through a dataset of patients' X-Ray images by utilizing Deep Learning, specifically convolutional neural network <b>Convolutional Neural Network (CNN)</b> and Transfer Learning of <b>ResNet50V2</b>. 
 </details>
 
@@ -261,7 +254,6 @@ This project detect patients with pneumonia through a dataset of patients' X-Ray
 
 <details>
 <summary><b>Classifying Real and Fake Disaster Tweets</b></summary>
-<br>
 <br>
 This project classifies real and fake disaster tweets through natural language processing. Besides word visualization on both kinds, the models used include shallow and deep neural networks, and also transformer model of <b>distilcase-bert-uncased</b>.
 </details>
@@ -271,15 +263,13 @@ This project classifies real and fake disaster tweets through natural language p
 <details>
 <summary><b>Time-Series Trade Forecasting</b></summary>
 <br>
-<br>
-This project forecasts future trades of stocks in Yahoo! Stock Price using deep learning models: <b>Recurrent Neural Network `RNN()`, Long-Short Term Memory `LSTM()`, and convolutional layer `Conv1D()`</b> along with hyerparameter tuning to optimize the model's accuracy in forecasting. 
+This project forecasts future trades of stocks in Yahoo! Stock Price using deep learning models: Recurrent Neural Network <b>RNN()</b>, Long-Short Term Memory <b>LSTM()</b>, and convolutional layer <b>Conv1D()</b> along with hyerparameter tuning to optimize the model's accuracy in forecasting. 
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/arashnic/time-series-forecasting-with-yahoo-stock-price) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/time-series_trade_forecasting.ipynb) | 🏷️`deep-learning` `sequence-models`
 
 <details>
 <summary><b>Predicting Listing Gains of the Indian IPO Market</b></summary>
-<br>
 <br>
 This project predicts companies that has listing gains across the Indian IPO market from a dataset of moneycontrol consisting of company names with its issues size and price and subscriptions from several entities. It begins from data exploration and visualization, treatment of outliers, and defining the classification model with deep neural network.
 </details>
@@ -289,7 +279,6 @@ This project predicts companies that has listing gains across the Indian IPO mar
 <details>
 <summary><b>Classifying Heart Disease</b></summary>
 <br>
-<br>
 This project classifies a patient of heart disease through several features by using <b>LogisticRegression()</b>. The <a href="https://archive.ics.uci.edu/dataset/45/heart+disease">dataset</a> is from the UCI Machine Learning Repository which includes several medical characteristics on each patient, including resting blood pressure, fasting blood sugar, up to ST depression induced by exercise and number of major vessels colored by spectroscopy.
 </details>
 
@@ -297,7 +286,6 @@ This project classifies a patient of heart disease through several features by u
 
 <details>
 <summary><b>Optimizing Model Prediction</b></summary>
-<br>
 <br>
 This project compares several models on `LinearRegression()` that include: <b>SequentialFeatureSelector</b> of Forward Selection and Backward Selection, <b>RidgeCV</b>, and <b>LassoCV</b>. The dataset used consists of feature that results in `area` of damage in a forest. We're using `wind` (Wind speed) and `temp` (Temperature) as columns for reference model, all column the numerical values for regularized models of `RidgeCV` and `LassoCV`, and we'll cherrypick the best 2-6 features on forward and backward selection accordingly.
 </details>
@@ -308,7 +296,6 @@ This project compares several models on `LinearRegression()` that include: <b>Se
 <details>
 <summary><b>Predicting Employee Productivity</b></summary>
 <br>
-<br>
 This project predicts productivity of garment factory employees using a model of <b>DecisionTreeClassifier() and RandomForestClassifier()</b> to get the strongest predictors. The dataset is from the UCI Machine Learning Repository which includes several aspects from day, team number, up to standard minute value for a task and incentive. This could give insights to managers regarding aspects that can influence actual productivity compared to the target, from time spent for a garment, up to incentives and over-working time.
 </details>
 
@@ -317,8 +304,7 @@ This project predicts productivity of garment factory employees using a model of
 <details>
 <summary><b>Predicting Heart Disease</b></summary>
 <br>
-<br>
-This project predicts a patient of getting a heart disease from several features by using k-Nearest Neighbors (k-NN). The dataset includes relevant information for each patient, from their personal information up to relevant medical data.
+This project predicts a patient of getting a heart disease from several features by using <b>k-Nearest Neighbors (k-NN)</b>. The dataset includes relevant information for each patient, from their personal information up to relevant medical data.
 </details>
 
 🔗[Dataset](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction) 🔗[nbviewer](https://nbviewer.org/github/itsalamhere/itsalamhere.github.io/blob/main/Notebooks/predicting_heart_disease.ipynb) | 🏷️`machine-learning` `k-nearest-neighbors`
