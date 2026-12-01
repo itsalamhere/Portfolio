@@ -2,7 +2,9 @@
 
 Hello!👋 I'm Alam, a biomedical engineering graduate from Indonesia 🇮🇩 
 
-I've been creating projects in healthcare and business, from data to insights that help support decisions in multiple teams--all of which are compiled here. Click through the dropdown to look upon the overview of each projects, and feel free to check the projects \[🔗] for a closer look. Thanks for checking in, and hope you enjoy!
+I've been creating projects in healthcare and business, from data to insights that help support decisions in multiple teams--all of which are compiled here. Click through the dropdown to look upon the overview of each projects, and feel free to check the projects \[🔗] for a closer look. 
+
+Thanks for checking in, and hope you enjoy!
 
 <details>
 <summary><b>Hospital Inpatient Discharges New York, 2020-2023</b></summary>
