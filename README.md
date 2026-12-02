@@ -1,8 +1,8 @@
 # 🧑‍💻Data Science Portfolio by Mohamad Alamsyah
 
-Hello!👋 I'm Alam, a biomedical engineering graduate from Indonesia 🇮🇩 
+Hello!👋 I'm Alam, a biomedical engineering graduate based in Indonesia 🇮🇩 
 
-I've been creating projects in healthcare and business, from data to insights that help support decisions in multiple teams--all of which are compiled here. Click through the dropdown to look upon the overview of each projects, and feel free to check the projects \[🔗] for a closer look. 
+I've been developing projects in healthcare and business, turning  data to insights that help support decisions in multiple teams--all of which are compiled here. You're more than welcome to click through dropdowns to look upon the overview of each projects, and feel free to check the links \[🔗] for a closer look. 
 
 Thanks for checking in, and hope you enjoy!
 
@@ -62,7 +62,7 @@ Thanks for checking in, and hope you enjoy!
 <li>Assembled visuals of customer segmentation by six variables, demographics, quarterly cohort analysis, booked flights and points, and scorecards for metrics of revenue, CLV, and churn rate </li></ul>
 </details>
 
-🔗[Dataset](https://www.kaggle.com/datasets/agungpambudi/airline-loyalty-campaign-program-impact-on-flights) 🔗[Tableau](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/airline-loyalty-programs/Amethyst-Airlines) | 🏷️`subscription` `airline-data` `tableau`
+🔗[Dataset](https://www.kaggle.com/datasets/agungpambudi/airline-loyalty-campaign-program-impact-on-flights) 🔗[Tableau (v2)](https://public.tableau.com/app/profile/mohamad.alamsyah/viz/airline-loyalty-programs-v2/Amethyst-Airlines) | 🏷️`subscription` `airline-data` `tableau`
 
 <details>
 <summary><b>E-Commerce Sales Dashboard, Ruby Goods</b></summary>
@@ -244,7 +244,7 @@ This project predicts patients of Hepatitis C based on a dataset of laboratory b
 This project predicts MVP in NBA seasons in 2020 to 2023 through three steps: collecting the data via web scraping from basketball-reference.com, data cleaning for training model purposes, and MVP predictions using three models of machine learning: <b>Ridge(), RandomForest(), and GradientBoosting()</b>
 </details>
 
-🔗[GitHub](https://github.com/itsalamhere/predicting-mvp-in-nba-seasons/tree/main) nbviewer: 🔗[1-web_scraping](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/1-web_scraping.ipynb) 🔗[2-data_cleaning](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/2-data_cleaning.ipynb) 🔗[3-mvp_pred](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/3-mvp_predictions.ipynb) | 🏷️`web-scraping` `machine-learning` `real-world-data`
+🔗[GitHub](https://github.com/itsalamhere/predicting-mvp-in-nba-seasons/tree/main) nbviewer: 🔗[1-web-scraping](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/1-web_scraping.ipynb) 🔗[2-data-cleaning](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/2-data_cleaning.ipynb) 🔗[3-mvp-pred](https://nbviewer.org/github/itsalamhere/predicting-mvp-in-nba-seasons/blob/main/3-mvp_predictions.ipynb) | 🏷️`web-scraping` `machine-learning` `real-world-data`
 
 <details>
 <summary><b>Detecting Pneumonia in X-Ray Images</b></summary>
